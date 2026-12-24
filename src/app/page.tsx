@@ -3,7 +3,7 @@ import { ProfileHero } from "@/components/record/ProfileHero";
 import { CareerTrace } from "@/components/record/CareerTrace";
 import { CapabilityConsole } from "@/components/record/CapabilityConsole";
 // import { ProjectRail } from "@/components/record/ProjectRail";
-import { buildPrinciples, profile } from "@/content/profile";
+import { profile } from "@/content/profile";
 
 export default function HomePage() {
   return (
@@ -45,37 +45,6 @@ export default function HomePage() {
 
       {/* <ProjectRail /> */}
       <CapabilityConsole />
-
-      <section className="bg-panel">
-        <div className="mx-auto max-w-[1400px] px-5 py-24 sm:px-8 lg:px-12">
-          <div className="grid gap-12 lg:grid-cols-[0.55fr_1.45fr]">
-            <div>
-              <p className="eyebrow">Build protocol</p>
-              <h2 className="mt-4 text-4xl font-semibold tracking-[-0.04em]">
-                How I approach the work.
-              </h2>
-            </div>
-            <div className="grid border-l border-t border-border sm:grid-cols-2">
-              {buildPrinciples.map((principle) => (
-                <article
-                  key={principle.index}
-                  className="min-h-56 border-b border-r border-border p-6 transition-colors hover:bg-background sm:p-8"
-                >
-                  <span className="font-mono text-[10px] text-signal">
-                    {principle.index}
-                  </span>
-                  <h3 className="mt-12 text-xl font-semibold">
-                    {principle.title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-6 text-muted">
-                    {principle.body}
-                  </p>
-                </article>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
 
       <section className="border-t border-border bg-signal text-ink">
         <div className="mx-auto flex max-w-[1400px] flex-col gap-8 px-5 py-16 sm:px-8 md:flex-row md:items-end md:justify-between lg:px-12">

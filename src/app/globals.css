@@ -125,6 +125,132 @@ a {
   scrollbar-width: thin;
 }
 
+.resume-page {
+  background: #e9e7df;
+  color: #111318;
+  padding: 2.5rem 1.25rem 3.5rem;
+}
+
+.resume-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.25rem;
+  max-width: 46rem;
+  margin: 0 auto 1.25rem;
+}
+
+.resume-kicker {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #555b65;
+}
+
+.resume-toggle {
+  display: inline-flex;
+  border: 1px solid #111318;
+  background: #fff;
+}
+
+.resume-toggle a {
+  padding: 0.7rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 650;
+  color: #111318;
+  text-decoration: none;
+}
+
+.resume-toggle a + a {
+  border-left: 1px solid #111318;
+}
+
+.resume-toggle a.is-active {
+  background: #c8ff45;
+}
+
+.resume-toggle a:focus-visible,
+.resume-actions a:focus-visible,
+.resume-print-button:focus-visible,
+.resume-sheet a:focus-visible {
+  outline: 2px solid #111318;
+  outline-offset: 2px;
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.resume-actions a,
+.resume-print-button {
+  border: 1px solid #111318;
+  background: #fff;
+  padding: 0.7rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 650;
+  color: #111318;
+  text-decoration: none;
+}
+
+.resume-print-button {
+  background: #c8ff45;
+  cursor: pointer;
+}
+
+.resume-sheet {
+  max-width: 46rem;
+  margin: 0 auto;
+  background: #fff;
+  padding: 1.75rem 1.25rem 2.25rem;
+}
+
+.resume-header {
+  border-bottom: 2px solid #111318;
+  padding-bottom: 1.15rem;
+}
+
+.resume-sheet h1 {
+  font-size: clamp(2rem, 6vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.resume-title {
+  margin-top: 0.45rem;
+  font-size: 1.1rem;
+  font-weight: 650;
+}
+
+.resume-path {
+  margin-top: 0.4rem;
+  max-width: 38rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #3b414b;
+}
+
+.resume-contact {
+  margin-top: 0.85rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.resume-contact a,
+.resume-sheet a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.resume-sheet section {
+  margin-top: 1.45rem;
+}
+
 .resume-heading {
   border-bottom: 1px solid #111318;
   padding-bottom: 0.25rem;
@@ -133,6 +259,51 @@ a {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+}
+
+.resume-sheet section > p,
+.resume-role-block p,
+.resume-cert p {
+  margin-top: 0.55rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.resume-role-block {
+  margin-top: 1.05rem;
+}
+
+.resume-role {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.resume-role-meta,
+.resume-stack {
+  color: #3b414b;
+}
+
+.resume-sheet ul {
+  margin: 0.55rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.resume-sheet li {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.resume-sheet-detailed section > p,
+.resume-sheet-detailed .resume-role-block p {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+@media (min-width: 640px) {
+  .resume-sheet {
+    padding: 2.4rem 2.5rem 2.8rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -162,5 +333,51 @@ a {
 
   .resume-page {
     min-height: auto;
+    background: white !important;
+    padding: 0;
+  }
+
+  .resume-toolbar {
+    display: none !important;
+  }
+
+  .resume-sheet {
+    max-width: none;
+    padding: 0;
+  }
+
+  .resume-sheet a {
+    text-decoration: none;
+  }
+
+  .resume-sheet h1 {
+    font-size: 20pt;
+  }
+
+  .resume-title {
+    font-size: 11.5pt;
+  }
+
+  .resume-path,
+  .resume-contact,
+  .resume-sheet section > p,
+  .resume-role-block p,
+  .resume-cert p,
+  .resume-sheet li {
+    font-size: 10pt;
+    line-height: 1.35;
+  }
+
+  .resume-sheet section {
+    margin-top: 0.7rem;
+  }
+
+  .resume-role-block {
+    margin-top: 0.55rem;
+    break-inside: avoid;
+  }
+
+  .resume-header {
+    padding-bottom: 0.55rem;
   }
 }
