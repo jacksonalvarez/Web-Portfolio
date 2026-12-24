@@ -47,15 +47,11 @@ export function ProfileHero() {
               <span className="text-signal">Alvarez.</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-8 text-foreground">
-              I build and run the AWS systems behind production software. At
-              Everblue I ship planned releases for the NC HOMES/HEAR rebate
-              platform used by 20,000+ end users.
+              I am a full-stack cloud engineer using AWS and web development to
+              build at scale.
             </p>
             <p className="mt-4 max-w-xl text-sm leading-7 text-muted">
-              The work is keeping those releases reliable after they go live:
-              deploying on AWS, tracing defects through logs and database
-              state, and leaving the system in a state another engineer can
-              operate.
+              I build the web applications and the AWS systems they run on.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link
