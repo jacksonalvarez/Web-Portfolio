@@ -42,7 +42,7 @@ export const profile = {
   extendedSummary:
     "I operate across engineering, infrastructure, security, automation, and executive communication layers. My work spans AWS architecture, compliance readiness, product delivery, deployment pipelines, and operational reporting for high-impact organizations and rapidly evolving products.",
   resumeSummary:
-    "Full-stack software engineer building and shipping production Next.js, Python, and GraphQL applications on AWS that administer $5M+ in federal energy-rebate funds. Makes planned software releases and deploys them to 20,000+ end users supporting NC HOMES/HEAR. Owns features end to end, debugs live systems, automates operations with LLM integrations, and led the company's SOC 2 compliance effort. Open to nationwide relocation.",
+    "Full-stack software engineer whose main priorities are making planned software releases and deploying them to 20,000+ end users supporting NC HOMES/HEAR. Builds and ships production Next.js, Python, and GraphQL applications on AWS that administer $5M+ in federal energy-rebate funds. Owns features end to end, debugs live systems, automates operations with LLM integrations, and led the company's SOC 2 compliance effort. Open to nationwide relocation.",
   resumeSummaryDetailed:
     "I am a full-stack software engineer building and shipping production Next.js, Python, and GraphQL applications on AWS. At Everblue I work as a Product Support Engineer on a 3-engineer product team, on a rebate-administration platform that has processed 626 redeemed reservations worth $5M+ in federal IRA (HOMES/HEAR) funds. My main priorities are making planned software releases and deploying them to 20,000+ end users supporting NC HOMES/HEAR. I own features end to end, debug live systems from worker logs and database state, and automate operations with LLM integrations. I also led the company's SOC 2 compliance effort. I am open to nationwide relocation.",
   story: [
@@ -79,16 +79,16 @@ export const experience: Experience[] = [
     summary:
       "Building and shipping full-stack features for a rebate-administration platform while owning production debugging, automation, and SOC 2 evidence collection.",
     highlights: [
-      "Build and maintain full-stack features (Next.js, Python, GraphQL) for a rebate-administration platform that has processed 626 redeemed reservations worth $5M+ in federal IRA (HOMES/HEAR) funds, as part of a 3-engineer product team.",
       "Make planned software releases and deploy them to 20,000+ end users supporting NC HOMES/HEAR.",
+      "Build and maintain full-stack features (Next.js, Python, GraphQL) for a rebate-administration platform that has processed 626 redeemed reservations worth $5M+ in federal IRA (HOMES/HEAR) funds, as part of a 3-engineer product team.",
       "Pitched automation initiatives to the CTO and shipped them end to end, including a Python webhook service that ingests WooCommerce events and uses GPT/LLMs to auto-enroll students into the correct courses via Airtable.",
       "Ship code changes and peer reviews on production software; resolve production defects—bad data, failed transactions, workflow bugs—by tracing root causes through worker logs and database state.",
       "Owned 50%+ of SOC 2 controls, driving evidence collection with the CTO and one engineer and completing the audit for about $2K in external cost instead of a compliance consultant.",
       "Built internal full-stack tools and automations, including web scrapers for Secureframe, deployed on AWS with Terraform, Docker, and GitHub CI/CD.",
     ],
     detailed: [
-      "I build and maintain full-stack features in Next.js, Python, and GraphQL for Everblue's rebate-administration platform. The platform has processed 626 redeemed reservations worth $5M+ in federal IRA (HOMES/HEAR) funds, and I do that work as part of a 3-engineer product team.",
       "My main priorities are making planned software releases and deploying them to 20,000+ end users supporting NC HOMES/HEAR.",
+      "I build and maintain full-stack features in Next.js, Python, and GraphQL for Everblue's rebate-administration platform. The platform has processed 626 redeemed reservations worth $5M+ in federal IRA (HOMES/HEAR) funds, and I do that work as part of a 3-engineer product team.",
       "I shipped automation initiatives end to end after pitching them to the CTO. One of those systems is a Python webhook service that ingests WooCommerce events and uses GPT/LLMs to auto-enroll students into the correct courses via Airtable.",
       "I ship code changes and peer reviews on production software, and I resolve production defects such as bad data, failed transactions, and workflow bugs by tracing root causes through worker logs and database state.",
       "I owned 50%+ of SOC 2 controls, drove evidence collection with the CTO and one engineer, and completed the audit for about $2K in external cost instead of a compliance consultant.",

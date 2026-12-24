@@ -18,20 +18,20 @@ export default function ContactPage() {
             <br />
             something real.
           </h1>
-          <p className="mt-6 max-w-lg text-lg leading-8 text-muted">
+          <p className="mt-6 max-w-lg text-lg leading-8 text-foreground/80">
             Product engineering, automation architecture, production systems, or
             an idea that needs a technical operating model.
           </p>
 
           <dl className="mt-12 space-y-6 border-t border-border pt-6">
             <div>
-              <dt className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted">
+              <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-foreground/70">
                 Based in
               </dt>
               <dd className="mt-2 text-sm">{profile.location}</dd>
             </div>
             <div>
-              <dt className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted">
+              <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-foreground/70">
                 Direct line
               </dt>
               <dd className="mt-2 text-sm">
@@ -44,20 +44,20 @@ export default function ContactPage() {
                 <br />
                 <a
                   href={`tel:${profile.phone.replace(/-/g, "")}`}
-                  className="text-muted hover:text-signal"
+                  className="text-foreground/80 hover:text-signal"
                 >
                   {profile.phone}
                 </a>
               </dd>
             </div>
             <div>
-              <dt className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted">
+              <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-foreground/70">
                 Elsewhere
               </dt>
               <dd className="mt-2 flex gap-4 font-mono text-xs">
                 <a
                   href={`https://github.com/${profile.github}`}
-                  className="text-muted transition-colors hover:text-signal"
+                  className="text-foreground/80 transition-colors hover:text-signal"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -65,7 +65,7 @@ export default function ContactPage() {
                 </a>
                 <a
                   href={profile.linkedin}
-                  className="text-muted transition-colors hover:text-signal"
+                  className="text-foreground/80 transition-colors hover:text-signal"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -76,12 +76,12 @@ export default function ContactPage() {
           </dl>
         </div>
 
-        <div className="self-start border border-[#4a5160] bg-[#1c2028] p-6 sm:p-10">
-          <div className="mb-8 flex items-center justify-between border-b border-border pb-4">
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">
+        <div className="self-start border border-[#d5d0c4] bg-[#f3f0e8] p-6 text-[#111318] sm:p-10">
+          <div className="mb-8 flex flex-col gap-2 border-b border-[#cfcabe] pb-4 sm:flex-row sm:items-center sm:justify-between">
+            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#111318]">
               New transmission
             </p>
-            <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-muted">
+            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#3b414b]">
               EmailJS / no storage
             </span>
           </div>

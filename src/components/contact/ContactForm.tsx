@@ -34,24 +34,24 @@ export function ContactForm() {
       <div>
         <label
           htmlFor="name"
-          className="block font-mono text-[11px] uppercase tracking-[0.16em] text-foreground"
+          className="block text-base font-semibold text-[#111318]"
         >
-          01 / Name
+          Name
         </label>
         <input
           id="name"
           name="name"
           autoComplete="name"
           required
-          className="mt-2 w-full border border-[#5b6370] bg-[#0f1218] px-3 py-3 text-base text-foreground outline-none transition-colors focus:border-signal"
+          className="mt-2 w-full border border-[#8b8478] bg-white px-3 py-3 text-base text-[#111318] outline-none transition-colors focus:border-[#111318]"
         />
       </div>
       <div>
         <label
           htmlFor="email"
-          className="block font-mono text-[11px] uppercase tracking-[0.16em] text-foreground"
+          className="block text-base font-semibold text-[#111318]"
         >
-          02 / Email
+          Email
         </label>
         <input
           id="email"
@@ -59,38 +59,38 @@ export function ContactForm() {
           type="email"
           autoComplete="email"
           required
-          className="mt-2 w-full border border-[#5b6370] bg-[#0f1218] px-3 py-3 text-base text-foreground outline-none transition-colors focus:border-signal"
+          className="mt-2 w-full border border-[#8b8478] bg-white px-3 py-3 text-base text-[#111318] outline-none transition-colors focus:border-[#111318]"
         />
       </div>
       <div>
         <label
           htmlFor="message"
-          className="block font-mono text-[11px] uppercase tracking-[0.16em] text-foreground"
+          className="block text-base font-semibold text-[#111318]"
         >
-          03 / What are we solving?
+          What are we solving?
         </label>
         <textarea
           id="message"
           name="message"
           required
           rows={6}
-          className="mt-2 w-full resize-y border border-[#5b6370] bg-[#0f1218] px-3 py-3 text-base text-foreground outline-none transition-colors focus:border-signal"
+          className="mt-2 w-full resize-y border border-[#8b8478] bg-white px-3 py-3 text-base text-[#111318] outline-none transition-colors focus:border-[#111318]"
         />
       </div>
       <button
         type="submit"
         disabled={status === "sending"}
-        className="bg-signal px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-signal-strong disabled:cursor-wait disabled:opacity-50"
+        className="bg-[#111318] px-6 py-3 text-sm font-semibold text-[#f3f0e8] transition-colors hover:bg-[#2a2e36] disabled:cursor-wait disabled:opacity-50"
       >
         {status === "sending" ? "Sending…" : "Send message"}
       </button>
       {status === "sent" && (
-        <p role="status" className="border-l border-success pl-4 text-sm text-success">
+        <p role="status" className="border-l border-[#111318] pl-4 text-sm text-[#111318]">
           Transmission received. Nothing was stored on this site.
         </p>
       )}
       {status === "error" && (
-        <p role="alert" className="border-l border-danger pl-4 text-sm text-danger">
+        <p role="alert" className="border-l border-[#9b2c1a] pl-4 text-sm text-[#9b2c1a]">
           {error}
         </p>
       )}
