@@ -44,7 +44,7 @@ EmailJS template should accept: `from_name`, `reply_to`, `message`.
 
 - `/` — complete narrative, career trace, project rail, and capabilities
 - `/work` — standalone professional record and selected artifacts
-- `/resume` — print-native résumé generated from the same typed content
+- `/resume` — high-level résumé as one continuous page; `?view=detailed` opens the longer website version
 - `/play` — lazy Unity WebGL cartridge bay for Backrooms
 - `/studio` — agentic build record and live GitHub activity
 - `/contact` — EmailJS contact form
@@ -61,7 +61,7 @@ Override the four `NEXT_PUBLIC_UNITY_*` URLs to swap in another build.
 
 Edit files in `src/content/`:
 
-- `profile.ts` — experience, projects, skills, story, and education
+- `profile.ts` — experience, projects, skills, story, education, and both résumé views
 - `site.ts` — metadata, navigation, stack, and build workflow
 
 ## Deploy

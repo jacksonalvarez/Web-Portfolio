@@ -34,7 +34,7 @@ export function ContactForm() {
       <div>
         <label
           htmlFor="name"
-          className="block font-mono text-[10px] uppercase tracking-[0.16em] text-muted"
+          className="block font-mono text-[11px] uppercase tracking-[0.16em] text-foreground"
         >
           01 / Name
         </label>
@@ -43,13 +43,13 @@ export function ContactForm() {
           name="name"
           autoComplete="name"
           required
-          className="mt-2 w-full border-b border-border bg-transparent px-0 py-3 text-base text-foreground outline-none transition-colors focus:border-signal"
+          className="mt-2 w-full border border-[#5b6370] bg-[#0f1218] px-3 py-3 text-base text-foreground outline-none transition-colors focus:border-signal"
         />
       </div>
       <div>
         <label
           htmlFor="email"
-          className="block font-mono text-[10px] uppercase tracking-[0.16em] text-muted"
+          className="block font-mono text-[11px] uppercase tracking-[0.16em] text-foreground"
         >
           02 / Email
         </label>
@@ -59,13 +59,13 @@ export function ContactForm() {
           type="email"
           autoComplete="email"
           required
-          className="mt-2 w-full border-b border-border bg-transparent px-0 py-3 text-base text-foreground outline-none transition-colors focus:border-signal"
+          className="mt-2 w-full border border-[#5b6370] bg-[#0f1218] px-3 py-3 text-base text-foreground outline-none transition-colors focus:border-signal"
         />
       </div>
       <div>
         <label
           htmlFor="message"
-          className="block font-mono text-[10px] uppercase tracking-[0.16em] text-muted"
+          className="block font-mono text-[11px] uppercase tracking-[0.16em] text-foreground"
         >
           03 / What are we solving?
         </label>
@@ -74,7 +74,7 @@ export function ContactForm() {
           name="message"
           required
           rows={6}
-          className="mt-2 w-full resize-y border-b border-border bg-transparent px-0 py-3 text-base text-foreground outline-none transition-colors focus:border-signal"
+          className="mt-2 w-full resize-y border border-[#5b6370] bg-[#0f1218] px-3 py-3 text-base text-foreground outline-none transition-colors focus:border-signal"
         />
       </div>
       <button

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="signal-grid min-h-[calc(100vh-4rem)]">
+    <div className="min-h-[calc(100vh-4rem)] bg-background">
       <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:px-12 lg:py-28">
         <div>
           <p className="eyebrow">Open channel</p>
@@ -76,7 +76,7 @@ export default function ContactPage() {
           </dl>
         </div>
 
-        <div className="self-start border border-border bg-panel p-6 sm:p-10">
+        <div className="self-start border border-[#4a5160] bg-[#1c2028] p-6 sm:p-10">
           <div className="mb-8 flex items-center justify-between border-b border-border pb-4">
             <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">
               New transmission

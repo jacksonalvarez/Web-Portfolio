@@ -2,13 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { profile } from "@/content/profile";
 
-const operatingLayers = [
-  ["PRODUCT", "Next.js · SaaS · delivery"],
-  ["SYSTEMS", "AWS · Azure AD · SCCM"],
-  ["AUTOMATION", "Python · PowerShell · AI"],
-  ["SECURITY", "SOC 2 · monitoring · operations"],
-] as const;
-
 export function ProfileHero() {
   return (
     <section className="relative overflow-hidden border-b border-border">
@@ -47,17 +40,22 @@ export function ProfileHero() {
           </figure>
 
           <div className="flex flex-col justify-center lg:max-w-[40rem] lg:pt-2">
-            <p className="eyebrow">{profile.headline}</p>
+            <p className="eyebrow">AWS Certified Cloud Practitioner</p>
             <h1 className="mt-4 text-[clamp(3.2rem,7vw,6.6rem)] font-semibold leading-[0.86] tracking-[-0.07em]">
               Jackson
               <br />
               <span className="text-signal">Alvarez.</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-8 text-foreground">
-              {profile.summary}
+              I build and run the AWS systems behind production software. At
+              Everblue I ship planned releases for the NC HOMES/HEAR rebate
+              platform used by 20,000+ end users.
             </p>
             <p className="mt-4 max-w-xl text-sm leading-7 text-muted">
-              {profile.extendedSummary}
+              The work is keeping those releases reliable after they go live:
+              deploying on AWS, tracing defects through logs and database
+              state, and leaving the system in a state another engineer can
+              operate.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link
@@ -89,24 +87,6 @@ export function ProfileHero() {
               </a>
             </div>
           </div>
-        </div>
-
-        <div className="grid border-l border-t border-border sm:grid-cols-2 lg:grid-cols-4">
-          {operatingLayers.map(([label, detail], index) => (
-            <div
-              key={label}
-              className="group min-h-32 border-b border-r border-border bg-background/80 p-5 transition-colors hover:bg-panel"
-            >
-              <div className="flex items-start justify-between">
-                <span className="font-mono text-[10px] text-muted">
-                  LAYER {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="h-2 w-2 bg-border transition-colors group-hover:bg-signal" />
-              </div>
-              <p className="mt-8 font-mono text-xs tracking-[0.12em]">{label}</p>
-              <p className="mt-2 text-xs text-muted">{detail}</p>
-            </div>
-          ))}
         </div>
       </div>
 
